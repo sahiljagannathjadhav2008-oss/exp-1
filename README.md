@@ -1,48 +1,51 @@
-# MargRakshak AI — Nashik Road Safety & Navigation
+# MargRakshak AI — Prototype 2
 
-A GitHub Pages-ready, mobile-friendly road-risk route-planning prototype using the supplied `blackspots_80.csv` as its final accident dataset.
+An interactive Nashik road-safety route comparison website. Prototype 2 adds a transparent risk-scoring engine over the supplied accident blackspot dataset.
 
-## Included
-- Interactive Leaflet map (OpenStreetMap road layer + Esri satellite layer)
-- Start/destination geocoding with OpenStreetMap Nominatim
-- Driving/cycling/walking route alternatives from the public OSRM routing service
-- 79 accident records plotted from `data/blackspots_80.csv`
-- Explainable, dynamic risk scoring using risk level, distance from route, and the dataset's peak-time field
-- Route priorities: balanced, safest, fastest
-- Route cards, nearby hazard list, map layers, location picker, responsive layout
+**Developer:** Sahil Jadhav  
+**Stack:** HTML, CSS, JavaScript, Leaflet, OpenStreetMap, Nominatim, OSRM  
+**Dataset:** `data/blackspots_80.csv` (79 records, 18 columns)
+
+## Features
+
+- Interactive road and satellite map.
+- Accident blackspot markers sourced from the supplied CSV.
+- A-to-B location search and alternative road routes.
+- Per-blackspot risk score using historical crash volume, fatality/injury rates, road surface, visibility, signage, lighting, fog/dust, crash cause, collision type, and dataset risk level.
+- Departure time, weekday/weekend, and seasonal scenario controls.
+- Route risk and safety index with an explanation of contributing locations.
+- Safest, Fastest, and Balanced route priorities.
+- Mobile-responsive interface.
 
 ## Run locally
-Because the app fetches the CSV, open it through a local HTTP server (not `file://`). For example:
+
+Because the site fetches a CSV file, serve the project over HTTP rather than opening `index.html` directly. For example, with Python installed:
 
 ```bash
 python -m http.server 8000
 ```
 
-Then open `http://localhost:8000` from this folder.
+Then open `http://localhost:8000/MargRakshak-AI/` if the server was started in the parent directory, or `http://localhost:8000/` if started inside this folder.
 
-## Deploy with GitHub Pages
-1. Create a GitHub repository and upload all files/folders from this ZIP.
-2. Open **Settings → Pages**.
-3. Choose **Deploy from a branch**, select `main` and `/ (root)`, then Save.
-4. Wait for the Pages deployment and open the published URL.
+## GitHub Pages
 
-A workflow is included at `.github/workflows/pages.yml` for GitHub Pages deployment using Actions.
+1. Upload the contents of this folder to the repository root.
+2. Keep `.github/workflows/pages.yml` and `.nojekyll`.
+3. In GitHub, open **Settings → Pages** and select **GitHub Actions** as the build/deployment source.
+4. Run the workflow from the Actions tab if it does not start automatically.
 
-## Risk engine (important)
-This first version does **not** train an ML model and does not claim to be generative AI. It uses an explainable rules-based decision engine so that adding a new row to the CSV immediately affects future route calculations without retraining. It checks accident points near each candidate route and applies a time-period adjustment using `Peak Time`.
+## External services and internet
 
-The score is a prototype estimate, not a validated crash probability or official safety rating. The dataset contains 79 rows and 18 columns. The app uses the supplied coordinates and fields as-is.
+- Leaflet library: `unpkg.com`.
+- Road map tiles: OpenStreetMap tile servers.
+- Satellite tiles: Esri World Imagery.
+- Address lookup: OpenStreetMap Nominatim.
+- Road routing and route duration: public OSRM demo endpoint.
 
-## External services and data limitations
-- OpenStreetMap tiles: map display.
-- Nominatim: address search and reverse geocoding.
-- OSRM public demo server: route geometry, distance and estimated duration.
-- Esri World Imagery: satellite map layer.
-- **Live traffic and live weather are not connected.** The CSV does not contain minute-by-minute traffic history or live weather. Departure-time selection adjusts the risk engine using the CSV's `Peak Time` field; it is not a live traffic forecast.
-- Public endpoints have usage policies, rate limits and no uptime guarantee. For production, use a contracted routing/geocoding provider and host your own backend/services as required.
+These are third-party services. The site sends entered location searches to Nominatim and route coordinates to OSRM. Map tile requests are sent to the tile providers. The supplied accident CSV itself is loaded from this website's own static files. No account, API key, or AI cloud model is used in Prototype 2.
 
-## Dataset columns
-Road Name, Road Class, Latitude, Longitude, Total Crashes, Fatal, Injuries, Peak Time, Peak Day, Season, Collision Type, Pavement, Street Light, Visibility, Fog/Dust Hazard, Missing Signage, Crash Cause, Risk Level.
+## Important limitations
 
-## Developer
-Sahil Jadhav
+This is a rule-based decision-support prototype, not a trained ML model or generative AI. It has no live traffic or weather connection. The CSV only distinguishes Day/Night peak periods, so it cannot reliably model morning-versus-afternoon traffic differences. Bike mode is currently a driving-route approximation. Risk scores are estimates, not official safety ratings or guarantees.
+
+See [MODEL_LOGIC.md](MODEL_LOGIC.md) for the formula and [TEST_REPORT.md](TEST_REPORT.md) for the validation performed.
