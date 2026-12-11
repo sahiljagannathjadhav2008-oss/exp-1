@@ -1,0 +1,81 @@
+Road Name,Road Class,Latitude,Longitude,Total Crashes,Fatal,Injuries,Peak Time,Peak Day,Season,Collision Type,Pavement,Street Light,Visibility,Fog/Dust Hazard,Missing Signage,Crash Cause,Risk Level
+mumbai agra highway,National Highway,19.98809,73.784670000000006,1104,314,431,Night,Weekdays,Winter/Fog,Vehicle to Vehicle,Potholes/Bad Surface,Day,Less than 25 Meters,No,Yes,No Violation,High
+nashik puna highway,National Highway,19.952670000000001,73.837789999999998,142,46,47,Day,Weekdays,Monsoon,Vehicle to Vehicle,Potholes/Bad Surface,Day,100 meters & above,No,Yes,No Violation,High
+TRAMBAK ROAD,State Highway,19.992100000000001,73.741380000000007,89,44,30,Day,Weekdays,Winter/Fog,Vehicle to Vehicle,Potholes/Bad Surface,Day,Less than 25 Meters,No,Yes,No Violation,High
+Mumbai agra road,National Highway,20.025770000000001,73.846149999999994,68,31,30,Night,Weekdays,Year-round,Vehicle to Vehicle,Potholes/Bad Surface,Day,Less than 25 Meters,No,Yes,No Violation,High
+nashik pune highway,National Highway,19.969280000000001,73.819580000000002,66,19,22,Day,Weekdays,Year-round,Vehicle to Vehicle,Potholes/Bad Surface,Day,Less than 25 Meters,No,Yes,No Violation,High
+Near Parijat Nagar Signal Mahatma Nagar Nashik,Local Road,20.008949999999999,73.758719999999997,65,7,18,Night,Weekdays,Winter/Fog,Vehicle to Vehicle,Good/Smooth,Day,Less than 25 Meters,No,No,High Speed,High
+Ambad link road,Other District Road,19.963259999999998,73.753860000000003,57,13,18,Day,Weekdays,Winter/Fog,Vehicle to Vehicle,Potholes/Bad Surface,Day,25 meters,No,Yes,No Violation,High
+SATPUR AMBAD LINK ROAD,Other District Road,19.965990000000001,73.731999999999999,50,18,17,Night,Weekdays,Monsoon,Vehicle to Vehicle,Potholes/Bad Surface,Day,25 meters,No,Yes,No Violation,High
+"Unnamed location (19.9787, 73.8084)",National Highway,19.978739999999998,73.808400000000006,42,13,19,Day,Weekdays,Year-round,Vehicle to Vehicle,Potholes/Bad Surface,Day,Less than 25 Meters,No,Yes,No Violation,High
+dindori road,State Highway,20.053170000000001,73.805930000000004,40,18,15,Night,Weekdays,Year-round,Vehicle to Vehicle,Potholes/Bad Surface,Day,25 meters,No,Yes,No Violation,High
+"Pipeline road, Anandvalli  ,NASHIK",Local Road,20.011320000000001,73.746359999999996,40,10,12,Day,Weekdays,Winter/Fog,Vehicle to Vehicle,Good/Smooth,Day,Less than 25 Meters,No,No,High Speed,High
+peth road,National Highway,20.032240000000002,73.798069999999996,34,12,12,Day,Weekdays,Winter/Fog,Vehicle to Vehicle,Good/Smooth,Day,50 meters,No,No,High Speed,High
+Ambad Link road,Local Road,19.98141,73.755129999999994,34,6,17,Night,Weekdays,Year-round,Vehicle to Vehicle,Potholes/Bad Surface,Day,25 meters,No,Yes,No Violation,High
+Baradan Phata Gangapur Road Nashik,Major District Road,20.021450000000002,73.726429999999993,31,10,11,Day,Weekdays,Winter/Fog,Vehicle to Vehicle,Potholes/Bad Surface,Day,Less than 25 Meters,No,No,High Speed,High
+ambad link road,Local Road,19.968630000000001,73.74306,30,12,11,Night,Weekdays,Year-round,Vehicle to Vehicle,Potholes/Bad Surface,Day,25 meters,No,No,High Speed,High
+Ashoka hospital to Indiranagar tunnel road,Local Road,19.975460000000002,73.789119999999997,29,10,16,Day,Weekdays,Winter/Fog,Vehicle to Pedestrian,Good/Smooth,Day,Less than 25 Meters,No,Yes,No Violation,High
+dindori road,Local Road,20.024529999999999,73.807789999999997,27,12,12,Day,Weekdays,Monsoon,Vehicle to Vehicle,Good/Smooth,Day,50 meters,No,No,High Speed,High
+Chhatrapati Sambhaji Nagar Nashik highway,State Highway,20.00742,73.819000000000003,27,9,17,Night,Weekdays,Year-round,Vehicle to Vehicle,Potholes/Bad Surface,Day,Less than 25 Meters,No,No,High Speed,High
+jail road,Major District Road,19.97306,73.840620000000001,26,10,9,Day,Weekdays,Monsoon,Vehicle to Vehicle,Good/Smooth,Day,50 meters,No,Yes,No Violation,High
+Lam Road,Major District Road,19.931809999999999,73.834149999999994,25,9,13,Night,Weekdays,Year-round,Vehicle to Vehicle,Potholes/Bad Surface,Day,Less than 25 Meters,No,Yes,No Violation,High
+Mumbai Agra Highway,National Highway,20.0396,73.868899999999996,23,8,8,Day,Weekdays,Year-round,Vehicle to Vehicle,Potholes/Bad Surface,Day,Less than 25 Meters,No,Yes,No Violation,Medium
+Nashik Pune road,National Highway,19.91038,73.905090000000001,22,8,9,Night,Weekdays,Year-round,Vehicle to Vehicle,Potholes/Bad Surface,Day,Less than 25 Meters,No,Yes,No Violation,Medium
+Mhasrul–Makhmalabad Link Road Nashik,State Highway,20.047560000000001,73.793210000000002,20,11,7,Night,Weekdays,Year-round,Vehicle to Vehicle,Potholes/Bad Surface,Day,Less than 25 Meters,No,Yes,No Violation,Medium
+nashik puna highway,National Highway,19.925059999999998,73.877510000000001,19,11,4,Day,Weekdays,Winter/Fog,Vehicle to Vehicle,Potholes/Bad Surface,Day,Less than 25 Meters,No,Yes,No Violation,Medium
+Nashik Poona Highway,National Highway,19.93188,73.865300000000005,19,8,8,Day,Weekdays,Winter/Fog,Vehicle to Vehicle,Good/Smooth,Day,Less than 25 Meters,No,Yes,No Violation,Medium
+"Ahilyabai Holkar chauk, Behind Gajanan maharaj temple                  maharaj",Local Road,20.00816,73.712829999999997,18,10,5,Night,Weekdays,Year-round,Vehicle to Pedestrian,Potholes/Bad Surface,Day,Less than 25 Meters,No,No,High Speed,Medium
+Morwadi Road,Local Road,19.9666,73.763499999999993,14,2,4,Day,Weekdays,Year-round,Vehicle to Vehicle,Good/Smooth,Day,25 meters,No,No,Changing lane without care; High Speed,Medium
+Mumbai–Agra Highway,National Highway,20.046759999999999,73.876199999999997,13,6,6,Night,Weekends,Winter/Fog,Vehicle to Vehicle,Good/Smooth,Day,Less than 25 Meters,No,Yes,No Violation,Medium
+nashik puna highway,National Highway,19.917850000000001,73.8904,13,6,5,Night,Weekdays,Year-round,Vehicle to Vehicle,Good/Smooth,Day,Less than 25 Meters,No,Yes,No Violation,Medium
+jail road,Major District Road,19.986699999999999,73.845029999999994,12,7,4,Night,Weekdays,Monsoon,Vehicle to Pedestrian,Potholes/Bad Surface,Day,Less than 25 Meters,No,Yes,No Violation,Medium
+Ashok Nagar Satpur,Collector Road,19.990169999999999,73.713070000000002,12,6,4,Night,Weekdays,Year-round,Vehicle to Vehicle,Good/Smooth,Night,25 meters,No,Yes,No Violation,Medium
+rasbihari link road,State Highway,20.031580000000002,73.813239999999993,12,4,6,Night,Weekdays,Winter/Fog,Vehicle to Vehicle,Potholes/Bad Surface,Night,25 meters,No,Yes,No Violation,Medium
+Makhmalabad Mhasrul road,Village Road,20.045929999999998,73.779679999999999,12,4,5,Night,Weekdays,Year-round,Vehicle to Vehicle,Potholes/Bad Surface,Day,Less than 25 Meters,No,Yes,No Violation,Medium
+AURANGABAD ROAD,State Highway,19.997979999999998,73.843999999999994,11,5,6,Night,Weekdays,Winter/Fog,Vehicle to Vehicle,Good/Smooth,Day,Less than 25 Meters,No,Yes,No Violation,Medium
+ABB TO CARBAN NAKA ROAD,Collector Road,20.00122,73.72475,11,5,3,Day,Weekdays,Year-round,Vehicle to Vehicle,Good/Smooth,Day,Less than 25 Meters,No,Yes,No Violation,Medium
+Indira Nagar jogging track road,Local Road,19.969069999999999,73.796899999999994,10,3,7,Night,Weekdays,Year-round,Vehicle to Vehicle,Good/Smooth,Night,Less than 25 Meters,No,Yes,No Violation,Medium
+Nashik Dindori Road,State Highway,20.040099999999999,73.804789999999997,10,4,4,Night,Weekdays,Year-round,Vehicle to Vehicle,Good/Smooth,Darkness with street lights on,Less than 25 Meters,No,Yes,No Violation,Medium
+Artilary Centre Road,Local Road,19.949680000000001,73.825339999999997,10,0,8,Night,Weekdays,Year-round,Vehicle to Vehicle,Good/Smooth,Night,Less than 25 Meters,No,Yes,No Violation,Medium
+Nashik Sheth Raod,State Highway,20.041029999999999,73.794089999999997,9,5,3,Night,Weekdays,Year-round,Vehicle to Vehicle,Potholes/Bad Surface,Night,Less than 25 Meters,No,Yes,No Violation,Low
+ITI Ambad road,Local Road,19.986540000000002,73.749292999999994,9,1,4,Day,Weekdays,Year-round,Vehicle to Vehicle,Potholes/Bad Surface,Day,25 meters,No,Yes,No Violation,Low
+"Wadala Pathardi Road, Nashik",Expressway,19.965509999999998,73.778469999999999,8,3,3,Night,Weekdays,Year-round,Vehicle to Pedestrian,Potholes/Bad Surface,Darkness with street lights on,Less than 25 Meters,No,Yes,No Violation,Low
+Tapovan Raod Nashik,Local Road,19.991669999999999,73.80883,8,2,5,Day,Weekdays,Year-round,Vehicle to Pedestrian,Good/Smooth,Day,Less than 25 Meters,No,No,High Speed; No Violation,Low
+peth road,National Highway,20.021519999999999,73.794300000000007,8,3,2,Night,Weekdays,Year-round,Vehicle to Vehicle,Potholes/Bad Surface,Night,25 meters,No,No,High Speed,Low
+Vadner Pathardi Road,Major District Road,19.942879999999999,73.798730000000006,8,2,4,Day,Weekdays,Winter/Fog,Vehicle to Vehicle,Potholes/Bad Surface,Day,25 meters,No,Yes,No Violation,Low
+Wadala Pathardi Road Indiranagar Nashik,Local Road,19.961510000000001,73.778469999999999,8,0,1,Day,Weekends,Monsoon,Vehicle to Vehicle,Potholes/Bad Surface,Day,Less than 25 Meters,No,No,Dangerous Overtaking; Using Phone while driving,Low
+mumbai agara road nashik,National Highway,20.058820000000001,73.888069999999999,7,5,2,Night,Weekdays,Monsoon,Vehicle to Vehicle,Good/Smooth,Day,Less than 25 Meters,No,No,High Speed; Illegal Parking on Road,Low
+NASHIK - PUNE HIGHWAY,National Highway,19.9008,73.919129999999996,7,5,1,Night,Weekdays,Monsoon,Vehicle to Vehicle,Good/Smooth,Day,Less than 25 Meters,No,Yes,No Violation,Low
+nashik trimbak highway,State Highway,19.972380000000001,73.681389999999993,7,4,2,Night,Weekdays,Monsoon,Vehicle to Vehicle,Good/Smooth,Day,25 meters,No,Yes,No Violation,Low
+Kishor suryawanshi marg,Local Road,20.040520000000001,73.798869999999994,7,2,5,Night,Weekdays,Winter/Fog,Vehicle to Vehicle,Good/Smooth,Night,Less than 25 Meters,No,Yes,No Violation,Low
+Nashik Aurangabad Highway,State Highway,19.996829999999999,73.908450000000002,7,3,2,Night,Weekdays,Monsoon,Vehicle to Vehicle,Good/Smooth,Day,Less than 25 Meters,No,Yes,No Violation,Low
+VADALA PARTHADI LINK ROAD,Local Road,19.96866,73.787490000000005,7,2,2,Day,Weekdays,Monsoon,Vehicle to Vehicle,Good/Smooth,Day,25 meters,No,Yes,No Violation,Low
+VADNER PATHRDI ROAD,Major District Road,19.937529999999999,73.828460000000007,7,1,4,Night,Weekdays,Winter/Fog,Vehicle to Vehicle,Good/Smooth,Day,100 meters & above,No,Yes,No Violation,Low
+Pavan Nager kadun shubam park kade jatana kbh shalechya bajula,Local Road,19.974920000000001,73.757050000000007,7,0,5,Day,Weekdays,Year-round,Vehicle to Pedestrian,Good/Smooth,Day,25 meters,No,Yes,No Violation,Low
+hirawadi road,Local Road,20.017199999999999,73.809060000000002,7,0,5,Day,Weekdays,Year-round,Vehicle to Vehicle,Good/Smooth,Day,25 meters,No,No,High Speed,Low
+College road Big bazaar,Local Road,20.007290000000001,73.76652,7,0,3,Night,Weekdays,Monsoon,Vehicle to Vehicle,Good/Smooth,Night,Less than 25 Meters,No,No,High Speed,Low
+aurangabad road,State Highway,19.99858,73.838229999999996,6,4,2,Day,Weekdays,Winter/Fog,Vehicle to Object / Property,Good/Smooth,Day,Less than 25 Meters,No,Yes,No Violation,Low
+"Hindustan bekrichya mage, aazad nager",Other District Road,19.973099999999999,73.736469999999997,6,3,3,Night,Weekends,Year-round,Vehicle to Pedestrian,Good/Smooth,Day,25 meters,No,No,High Speed,Low
+Ashok Nagar,Local Road,19.988420000000001,73.721429999999998,6,3,2,Night,Weekends,Monsoon,Vehicle to Object / Property,Good/Smooth,Night,25 meters,No,Yes,No Violation,Low
+Lam road,Local Road,19.911650000000002,73.832909999999998,6,2,4,Day,Weekends,Winter/Fog,Vehicle to Vehicle,Good/Smooth,Day,100 meters & above,No,No,Dangerous Overtaking,Low
+"Bharat Bekri, Gangapur road ,Balvant nagar,Nashik",Major District Road,20.0136,73.741029999999995,6,2,2,Night,Weekdays,Winter/Fog,Vehicle to Vehicle,Good/Smooth,Night,Less than 25 Meters,No,No,High Speed,Low
+ashok nagar te carben naka road,Local Road,19.99755,73.708709999999996,6,0,6,Day,Weekdays,Year-round,Vehicle to Pedestrian,Potholes/Bad Surface,Day,25 meters,No,Yes,No Violation,Low
+"DK Nagar Datta Msndir chauk , Nashik",Local Road,20.01756,73.765289999999993,6,1,3,Day,Weekdays,Monsoon,Vehicle to Vehicle,Good/Smooth,Day,Less than 25 Meters,No,No,High Speed,Low
+aagar takli road,Local Road,19.985130000000002,73.817629999999994,6,0,4,Day,Weekdays,Monsoon,Vehicle to Vehicle,Good/Smooth,Day,50 meters,No,Yes,No Violation,Low
+Vihitgav to Vadner Dumala,State Highway,19.93601,73.820520000000002,5,3,2,Day,Weekdays,Winter/Fog,Vehicle to Vehicle,Good/Smooth,Day,25 meters,No,Yes,No Violation,Low
+"Bardanfata near,kardile kirana shop ,shivaji nagar ,nashik",Local Road,20.016940000000002,73.718379999999996,5,3,2,Day,Weekdays,Monsoon,Vehicle to Vehicle,Good/Smooth,Day,Less than 25 Meters,No,No,High Speed,Low
+Rajeev Gandhi Bhavan -canada corner road,Local Road,20.00075,73.772940000000006,5,1,4,Night,Weekdays,Year-round,Vehicle to Vehicle,Potholes/Bad Surface,Day,Less than 25 Meters,No,Yes,No Violation,Low
+Bali mandir - siddivinayak chowk,Expressway,20.006250000000001,73.831689999999995,5,2,1,Night,Weekdays,Monsoon,Vehicle to Pedestrian,Good/Smooth,Night,25 meters,No,No,High Speed; No Violation,Low
+Tapovan Road Nashik,Local Road,19.997689999999999,73.809690000000003,5,1,3,Day,Weekdays,Year-round,Vehicle to Vehicle,Good/Smooth,Day,Less than 25 Meters,No,No,High Speed,Low
+Tapowanroad,Local Road,19.9894,73.805289999999999,5,0,5,Night,Weekdays,Year-round,Vehicle to Bicycle,Good/Smooth,Day,Less than 25 Meters,No,Yes,No Violation,Low
+trabk nashi road,State Highway,19.97908,73.702039999999997,4,4,0,Night,Weekends,Monsoon,No Collision,Potholes/Bad Surface,Twilight,25 meters,No,Yes,No Violation,Low
+aurangabad rod,State Highway,20.001169999999998,73.8797,4,3,1,Night,Weekdays,Winter/Fog,Vehicle to Pedestrian,Potholes/Bad Surface,Twilight,100 meters & above,No,No,High Speed,Low
+Matori road to mahkhmalabad,Other District Road,20.053809999999999,73.756010000000003,4,3,1,Day,Weekdays,Year-round,Vehicle to Vehicle,Good/Smooth,Day,25 meters,No,Yes,No Violation,Low
+Nashik Trimbak Road,State Highway,19.97664,73.692390000000003,4,3,1,Night,Weekends,Year-round,Vehicle to Pedestrian,Good/Smooth,Day,50 meters,No,No,"Dangerous Overtaking, High Speed; No Violation",Low
+NH50,National Highway,19.942640000000001,73.851659999999995,4,2,1,Night,Weekdays,Winter/Fog,Vehicle to Vehicle,Good/Smooth,Twilight,50 meters,No,Yes,No Violation,Low
+aanand road,Local Road,19.905429999999999,73.826400000000007,4,1,3,Day,Weekdays,Monsoon,Vehicle to Pedestrian,Good/Smooth,Day,100 meters & above,No,No,High Speed,Low
+"ABB to mahindra circle road, MIDC, Satpur",State Highway,19.981940000000002,73.717740000000006,4,2,0,Day,Weekends,Winter/Fog,Vehicle to Vehicle,Good/Smooth,Day,25 meters,No,Yes,No Violation,Low
+canda corner nashik,Local Road,20.001519999999999,73.763369999999995,4,0,3,Night,Weekends,Year-round,Vehicle to Vehicle,Good/Smooth,Night,Less than 25 Meters,No,No,High Speed,Low
+juna saikheda road jail road Nashik road nasik,Local Road,19.97392,73.829229999999995,4,0,3,Day,Weekdays,Year-round,Vehicle to Pedestrian,Potholes/Bad Surface,Day,25 meters,Yes,No,Drunken Driving / Consumption of Alcohol; No Violation,Low
+BHUJBAL FARM ROAD NASHIK,Local Road,19.86872,73.83614,4,0,3,Night,Weekdays,Winter/Fog,Vehicle to Vehicle,Good/Smooth,Day,25 meters,No,No,High Speed; Rash Driving,Low
+
