@@ -13,3 +13,4 @@
 | Live geocoding, routing, map tiles, API failures | NOT TESTED |
 | Browser UI, mobile layout, model failure fallback | NOT TESTED |
 | GitHub Actions workflow and Pages deploy | NOT TESTED |
+| Place choice and routing flow with simulated services (11 Dec fix) | PASS |
